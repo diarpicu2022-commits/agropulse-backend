@@ -1,0 +1,32 @@
+# ─── Variables de entorno / Secretos ────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ─── Base de datos local SQLite ─────────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+
+# ─── Build / Maven ──────────────────────────────────────────────────
+target/
+*.class
+*.jar
+!lib/*.jar
+
+# ─── IDEs ────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+*.orig
+
+# ─── Sistema operativo ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
